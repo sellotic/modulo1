@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación a tu Medida: La Revolución del Aprendizaje Adaptativo y la IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            line-height: 1;
+            color: #3498DB;
+            font-weight: bold;
+        }
+        .icon-text {
+            font-size: 3rem;
+        }
+    </style>
+</head>
+<body class="bg-[#ECF0F1]">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-5xl">
+
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#2C3E50] tracking-tight">Educación a tu Medida</h1>
+            <p class="mt-4 text-lg md:text-xl text-[#2C3E50]/80 max-w-3xl mx-auto">La Revolución del Aprendizaje Adaptativo y la IA Multimodal. ¿Te imaginas una educación diseñada solo para ti? ¡Ya no es ciencia ficción! La tecnología está personalizando cómo aprendemos.</p>
+        </header>
+
+        <main class="space-y-12 md:space-y-20">
+
+            <section id="adaptive-learning" class="bg-white rounded-2xl shadow-lg p-6 md:p-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl font-bold text-[#8E44AD]">1. ¿Qué es el Aprendizaje Adaptativo?</h2>
+                        <p class="mt-4 text-base text-gray-700">No es un curso igual para todos, es un camino de aprendizaje que se ajusta dinámicamente a ti. El sistema observa cómo progresas y personaliza la experiencia para maximizar tu potencial, actuando como un tutor digital siempre presente.</p>
+                    </div>
+                    <div class="flex flex-col items-center space-y-4">
+                        <div class="w-full max-w-sm p-4 bg-[#ECF0F1] rounded-lg text-center shadow-inner">
+                            <p class="font-bold text-[#2C3E50]">Detecta tus fortalezas</p>
+                            <p class="text-sm text-gray-600">Identifica lo que se te da bien</p>
+                        </div>
+                        <div class="flow-arrow">&#11167;</div>
+                        <div class="w-full max-w-sm p-4 bg-[#ECF0F1] rounded-lg text-center shadow-inner">
+                            <p class="font-bold text-[#2C3E50]">Identifica tus debilidades</p>
+                            <p class="text-sm text-gray-600">Ve dónde necesitas un empujón</p>
+                        </div>
+                        <div class="flow-arrow">&#11167;</div>
+                        <div class="w-full max-w-sm p-4 bg-gradient-to-r from-[#3498DB] to-[#8E44AD] rounded-lg text-center shadow-md text-white">
+                            <p class="font-bold">Adapta el contenido</p>
+                            <p class="text-sm opacity-90">Modifica los materiales y la dificultad</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="multimodal-ai" class="bg-white rounded-2xl shadow-lg p-6 md:p-10">
+                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="relative flex justify-center items-center h-80">
+                        <div class="absolute w-40 h-40 bg-[#2C3E50] rounded-full flex items-center justify-center text-white text-center p-4 shadow-2xl">
+                            <span class="text-xl font-bold">IA Multimodal</span>
+                        </div>
+                        <div class="absolute transform translate-x-32 -translate-y-20 text-center">
+                            <p class="icon-text">&#128221;</p><span class="font-semibold text-[#2C3E50]">Texto</span>
+                        </div>
+                         <div class="absolute transform translate-x-40 translate-y-10 text-center">
+                            <p class="icon-text">&#127916;</p><span class="font-semibold text-[#2C3E50]">Video</span>
+                        </div>
+                        <div class="absolute transform -translate-x-32 -translate-y-20 text-center">
+                            <p class="icon-text">&#128247;</p><span class="font-semibold text-[#2C3E50]">Imágenes</span>
+                        </div>
+                        <div class="absolute transform -translate-x-40 translate-y-10 text-center">
+                           <p class="icon-text">&#127911;</p><span class="font-semibold text-[#2C3E50]">Audio</span>
+                        </div>
+                    </div>
+                     <div class="text-center md:text-left">
+                        <h2 class="text-3xl font-bold text-[#3498DB]">2. IA Multimodal: El Cerebro de Todo</h2>
+                        <p class="mt-4 text-base text-gray-700">La Inteligencia Artificial es el motor que personaliza el camino, pero la IA Multimodal va un paso más allá. No solo procesa texto, sino que entiende y combina imágenes, audio y video para crear materiales de aprendizaje increíblemente ricos y dinámicos.</p>
+                         <ul class="mt-4 space-y-2 text-left">
+                            <li class="flex items-start"><span class="text-[#3498DB] font-bold mr-2">&#10004;</span><span><strong class="text-gray-800">Crea materiales dinámicos:</strong> Convierte temas complejos en videos o esquemas interactivos.</span></li>
+                            <li class="flex items-start"><span class="text-[#3498DB] font-bold mr-2">&#10004;</span><span><strong class="text-gray-800">El aprendizaje cobra vida:</strong> Hace que los contenidos sean mucho más atractivos y fáciles de asimilar.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="benefits" class="bg-white rounded-2xl shadow-lg p-6 md:p-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                     <div class="text-center md:text-left">
+                        <h2 class="text-3xl font-bold text-[#E91E63]">3. Beneficios Clarísimos</h2>
+                        <p class="mt-4 text-base text-gray-700">La combinación de estas tecnologías no solo moderniza la educación, sino que la transforma, ofreciendo ventajas tangibles tanto para estudiantes como para educadores. El resultado es un ecosistema de aprendizaje más eficiente, atractivo y justo para todos.</p>
+                    </div>
+                    <div>
+                        <div class="chart-container">
+                            <canvas id="benefitsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="formula" class="text-center">
+                <h2 class="text-2xl font-bold text-[#2C3E50]">La Fórmula del Éxito</h2>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 mt-6 text-xl md:text-2xl font-bold">
+                    <div class="bg-white p-6 rounded-lg shadow-md text-[#8E44AD] min-w-[200px]">Aprendizaje Adaptativo</div>
+                    <div class="text-5xl font-black text-[#2C3E50]">+</div>
+                    <div class="bg-white p-6 rounded-lg shadow-md text-[#3498DB] min-w-[200px]">IA Multimodal</div>
+                    <div class="text-5xl font-black text-[#2C3E50]">=</div>
+                </div>
+                 <div class="mt-6">
+                    <div class="bg-gradient-to-r from-[#8E44AD] to-[#3498DB] text-white p-6 rounded-lg shadow-xl inline-block">
+                        <p class="text-xl md:text-2xl font-bold">¡Una educación más dinámica, personal y efectiva para todos!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-12 md:mt-20 py-6 border-t border-gray-300">
+            <p class="text-gray-600">Infografía generada con tecnologías web modernas.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const benefitsCtx = document.getElementById('benefitsChart').getContext('2d');
+        const benefitsChart = new Chart(benefitsCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Personal y Efectivo', 'Más Atractivo', 'Te da el Control', 'Más Inclusiva'],
+                datasets: [{
+                    label: 'Beneficios',
+                    data: [25, 25, 25, 25],
+                    backgroundColor: [
+                        '#3498DB',
+                        '#8E44AD',
+                        '#E91E63',
+                        '#F1C40F'
+                    ],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                         labels: {
+                            padding: 20,
+                            font: {
+                                size: 14,
+                                family: 'Inter'
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                },
+                cutout: '50%'
+            }
+        });
+    </script>
+</body>
+</html>
